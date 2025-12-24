@@ -1,0 +1,38 @@
+body {
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at center,pink,grey);
+
+
+}
+.switch {
+    height: 200px;
+    width: 350px;
+    position: relative;
+    background-color:lemonchiffon;
+    border-radius: 100px;
+    
+    margin-top: 20%;
+    
+}
+.switch input{
+    display: none;
+}
+ .switch label {
+    height: 160px;
+    width: 160px;
+    background-color: azure;
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    cursor:pointer;
+    transition:0.4s;
+
+ }
+.switch input:checked + label {
+    left:170px;
+    background-color: crimson;
+}
